@@ -5,9 +5,13 @@ Para ejecutar es necesario tener:
 node 24
 
 Ejecutar comando 
+
 //Instala dependencias del proyecto
+
 npm install
+
 //Para iniciar
+
 npm run dev
 
 La terminar mostrara el link donde inicia el proyecto.
